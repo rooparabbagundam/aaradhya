@@ -1,0 +1,6 @@
+{
+  "name": "AARADHYA – South Indian Heritage Jewels",
+  "description": "Luxury South Indian traditional and bridal jewellery e-commerce storefront and administrative management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
